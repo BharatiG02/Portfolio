@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bharati Gornal – Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b1020;
+      --surface: #121933;
+      --text: #e7ecff;
+      --muted: #a8b2d8;
+      --brand: #7c9cff;
+      --brand-2: #8ef0ff;
+    }
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    header {
+      padding: 20px;
+      text-align: center;
+      background: rgba(10,14,30,0.8);
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+    header p {
+      color: var(--muted);
+      margin: 5px 0 0;
+    }
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 50px 20px;
+    }
+    h2 {
+      font-size: 1.5rem;
+      border-bottom: 2px solid var(--brand);
+      display: inline-block;
+      margin-bottom: 20px;
+    }
+    .skills, .languages, .strengths {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .chip {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 14px;
+    }
+    .project, .experience-item, .edu-item {
+      background: var(--surface);
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    .muted { color: var(--muted); }
+    footer {
+      text-align: center;
+      padding: 20px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      color: var(--muted);
+    }
+    a { color: var(--brand-2); text-decoration: none; }
+    @media (max-width: 600px) {
+      section { padding: 30px 15px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bharati Gornal</h1>
+    <p>Aspired Full Stack Developer</p>
+    <p>📞 8970429433 | 📧 <a href="mailto:bharatigornal@gmail.com">bharatigornal@gmail.com</a></p>
+    <p><a href="https://www.linkedin.com/in/bharati-gornal-71b113248/" target="_blank">LinkedIn</a> | Bijapur, Karnataka</p>
+  </header>
+
+  <section>
+    <h2>Profile Summary</h2>
+    <p>Aspiring Full Stack Developer with expertise in Java, .NET, C#, HTML, CSS, JavaScript, and SQL. Experienced in building web applications, including event management systems. Strong problem-solving abilities, quick learning, and effective teamwork skills. Seeking to contribute to innovative software projects while continuously developing technical capabilities.</p>
+<p> I have completed Java FullStack and .Net FullStack course from Besant technologies, Bangalore. </p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <span class="chip">Java</span>
+      <span class="chip">C#</span>
+      <span class="chip">HTML</span>
+      <span class="chip">CSS</span>
+      <span class="chip">JavaScript</span>
+      <span class="chip">SQL</span>
+      <span class="chip">ASP.NET</span>
+      <span class="chip">.NET Framework</span>
+      <span class="chip">MS SQL</span>
+      <span class="chip">MySQL</span>
+      <span class="chip">Visual Studio</span>
+      <span class="chip">Eclipse</span>
+      
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="project">
+      <b>Inter-college Event Management System</b>
+      <p class="muted">Developed a web-based application for managing inter-college events with online registration and feedback features. Eliminated manual data entry issues with validation and error messaging.</p>
+      <p class="muted">Tech Stack: C#, ASP.NET, MS SQL</p>
+    </div>
+    <div class="project">
+      <b>C Programming Quiz Web Application</b>
+      <p class="muted">Created an interactive quiz platform for testing C programming knowledge, with login, and instant scoring.</p>
+      <p class="muted">Tech Stack: HTML, CSS, JavaScript</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="experience-item">
+      <b>Intern – Cubicide Technologies</b> <span class="muted">(06/2023 – 09/2023)</span>
+      <p class="muted">Worked on the Inter-college Event Management System project. Collaborated with the development team to design, implement, and test application features.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="edu-item">
+      <b>BCA in Computer Applications</b>
+      <p class="muted">Chetana BCA College, Vijayapur (2020 – 2023)</p>
+<p class="muted">Percentage: 93%</p>
+
+    </div>
+    <div class="edu-item">
+      <b>XII</b>
+      <p class="muted">Shri Rabindranath PU Science College, Vijayapur (2018 – 2020)</p>
+<p class="muted">Percentage: 90%</p>
+    </div>
+    <div class="edu-item">
+      <b>X</b>
+      <p class="muted">Shri Rabindranath Tagore High School, Vijayapur (2017 – 2018)</p>
+<p class="muted">Percentage: 93%</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Languages</h2>
+    <div class="languages">
+      <span class="chip">English</span>
+      <span class="chip">Kannada</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Strengths</h2>
+    <div class="strengths">
+      <span class="chip">Self-Motivated</span>
+      <span class="chip">Quick Learner</span>
+      <span class="chip">Active Listening</span>
+      <span class="chip">Teamwork</span>
+      <span class="chip">Communication</span>
+    </div>
+  </section>
+
+  <footer>
+    &copy; <span id="year"></span> Bharati Gornal. All Rights Reserved.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
